@@ -24,6 +24,7 @@ All five books are typeset in `tufte-book` LaTeX with non-overlapping marginal v
 | 3 | **Pali Made Easy** | [`Pali_Made_Easy.pdf`](Pali_Made_Easy.pdf) | Romanized Pali; gradual external *sandhi* | 21st-century London | 1,388 entries |
 | 4 | **Sanskrit Made Easy** | [`Sanskrit_Made_Easy.pdf`](Sanskrit_Made_Easy.pdf) | Classical Sanskrit (IAST); gradual external *sandhi* | 21st-century London | 1,410 entries |
 | 5 | **Classical Chinese Made Easy** | [`Classical_Chinese_Made_Easy.pdf`](Classical_Chinese_Made_Easy.pdf) | Traditional Chinese (*wényán*); Modern Cantonese (Jyutping–Yale) | 21st-century Bangkok | 2,700+ entries |
+| 6 | **Vedic Sanskrit Easy Way** | [`Vedic_Sanskrit_Easy_Way.pdf`](Vedic_Sanskrit_Easy_Way.pdf) | Vedic Sanskrit (IAST); pitch accent & staged *sandhi* | 21st-century London | 1,495 entries |
 
 ---
 
@@ -54,6 +55,9 @@ A Classical Sanskrit (IAST) course featuring Ārthuraḥ, Elenā, Ācāryaḥ Al
 ### 5. [Classical Chinese Made Easy](Classical_Chinese_Made_Easy.pdf)
 Set in 21st-century Bangkok with a Chinese-Thai family, four international friends, Master Húng (孔仲尼), and Prof. Oi-jān-sih (愛因士). Glossed throughout with furigana-style Modern Cantonese recitation (Jyutping initials/finals with Yale tone diacritics) to preserve Middle Chinese codas and tones. Includes Thai cognate bridges, Tang and Song poetry in Chapters 31–50, a dedicated **Chapter 51** on Classical Chinese poetry composition, and a 2,700+-entry dictionary.
 
+### 6. [Vedic Sanskrit Easy Way](Vedic_Sanskrit_Easy_Way.pdf)
+A Romanized IAST Vedic Sanskrit course (413 pages) set in 21st-century London, following Ārthuraḥ, Elenā, Oliḥ, Sofī, four exchange friends, Ācāryaḥ Albhartaḥ, and Devadattaḥ Bhāradvājaḥ—a young Vedic Brahmin scholar from 3,000 years ago. Omits the dual number while covering authentic Vedic moods (Subjunctive *leṭ*, Aorist, Injunctive, Optative, and Conditional), stages *sandhi* across three phases (zero external *sandhi* in Chapters 1–15, vowel *sandhi* in Chapters 16–30, consonant and *visarga sandhi* in Chapters 31–50), and highlights Thai cognates in marginal glosses. Concludes Chapters 31–50 with original Vedic poems, supported by **Chapter 51: Vedic Sanskrit Poetry** (*Śloka*, *Gāyatrī*, *Triṣṭubh*, quantitative scansion, and pitch accent) and a 1,495-word alphabetical dictionary.
+
 ---
 
 ## Repository Structure
@@ -66,4 +70,5 @@ Ancient-Languages-Made-Easy/
 ├── Pali_Made_Easy.pdf
 ├── Sanskrit_Made_Easy.pdf
 └── Classical_Chinese_Made_Easy.pdf
+└── Vedic_Sanskrit_Easy_Way.pdf
 ```
