@@ -70,5 +70,5 @@ Ancient-Languages-Made-Easy/
 ├── Pali_Made_Easy.pdf
 ├── Sanskrit_Made_Easy.pdf
 └── Classical_Chinese_Made_Easy.pdf
-└── Vedic_Sanskrit_Easy_Way.pdf
+└── Vedic_Sanskrit_Made_Easy.pdf
 ```
