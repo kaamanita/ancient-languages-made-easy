@@ -1,0 +1,69 @@
+# Ancient Languages Made Easy
+
+**A 21st-Century Natural Method Textbook Series for Classical Languages**  
+*Compiled by Prachya Boonkwan*
+
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+---
+
+## Overview
+
+**Ancient Languages Made Easy** is an open-source series of five illustrated textbooks designed for high-school students and self-learners. Inspired by Hans H. Ørberg’s *Lingua Latina per se Illustrata* (**Natural Method**), each volume teaches a classical language inductively through a continuous, engaging narrative set in the 21st century—replacing rote declension and conjugation drills with comprehensible input, modern daily life, science, and cross-cultural dialogue.
+
+All five books are typeset in `tufte-book` LaTeX with non-overlapping marginal vocabulary glosses, full-width illustrations, structured grammar notes, active speaking exercises, and comprehensive alphabetical dictionaries.
+
+---
+
+## Books in the Series
+
+| # | Title | Download PDF | Script & Pronunciation | Setting | Dictionary |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Latin Made Easy** | [`Latin_Made_Easy.pdf`](Latin_Made_Easy.pdf) | Latin with macrons & `-ëre` markers; US/UK pronunciation | 21st-century London | 1,541 entries |
+| 2 | **Ancient Greek Made Easy** | [`Ancient_Greek_Made_Easy.pdf`](Ancient_Greek_Made_Easy.pdf) | Polytonic Greek; Roman Koine pronunciation & Katharevousa | 21st-century London | 1,389 entries |
+| 3 | **Pali Made Easy** | [`Pali_Made_Easy.pdf`](Pali_Made_Easy.pdf) | Romanized Pali; gradual external *sandhi* | 21st-century London | 1,388 entries |
+| 4 | **Sanskrit Made Easy** | [`Sanskrit_Made_Easy.pdf`](Sanskrit_Made_Easy.pdf) | Classical Sanskrit (IAST); gradual external *sandhi* | 21st-century London | 1,410 entries |
+| 5 | **Classical Chinese Made Easy** | [`Classical_Chinese_Made_Easy.pdf`](Classical_Chinese_Made_Easy.pdf) | Traditional Chinese (*wényán*); Modern Cantonese (Jyutping–Yale) | 21st-century Bangkok | 2,700+ entries |
+
+---
+
+## Shared Pedagogical Design
+
+- **Natural Method Immersion:** Every chapter features three graded narrative scenes and one everyday conversation scene, paired with marginal glosses, English *Scene Overviews*, and scaffolded translations.
+- **Berlitz Five Phases of Vocabulary Progression:** Each textbook spans **50 graded chapters** (plus an introductory **Chapter 0** covering script, phonology, and prosody) organized across five progressive phases—moving from concrete everyday objects and routines to storytelling, science, artificial intelligence, ethics, and formal debate.
+- **Tiered Vocabulary Framework:** Vocabulary is systematically layered using Beck, McKeown, and Kucan’s three-tier progression, maximizing cognate bridges (including English and Thai cognates where applicable).
+- **Recurring Multicultural Cast:** Each volume follows a warm modern family, four international teenage exchange students, two scene-stealing pets, an eccentric Einstein-inspired science mentor, and an authentic historical mentor who bridges ancient culture with the modern world.
+- **Rich Visual Storytelling:** Illustrated throughout with character reference portraits, custom chapter scenes, and full-page cover artwork.
+
+---
+
+## Volume Highlights
+
+### 1. [Latin Made Easy](Latin_Made_Easy.pdf)
+Follow the British Bennett family, four Asian exchange students, Professor Albertus, and Mārcus Valerius Prīscus from Ancient Rome across 50 chapters (457 pages). Features consistent vowel macrons, umlaut-marked third-conjugation `-iō` infinitives (`-ëre`), poetic meter in Chapter 0, 500 speaking tasks, and a 1,541-entry Latin–English dictionary.
+
+### 2. [Ancient Greek Made Easy](Ancient_Greek_Made_Easy.pdf)
+Set in modern London with Alexandros, Helene, their children, international friends, Professor Albertos, and Nikias from Classical Athens (570 pages). Uses Roman Koine pronunciation with hyphenated syllables and bolded stress, adapts Katharevousa vocabulary for modern life, and includes 500 speaking exercises alongside a 1,389-entry Ancient Greek–English dictionary.
+
+### 3. [Pali Made Easy](Pali_Made_Easy.pdf)
+A Romanized Pali course set in 21st-century London featuring an ancient Indian aristocrat from Sāvatthī and an eccentric physicist. Introduces external *sandhi* in four gradual stages across 50 *vaggas* (from zero external sandhi in Chapters 1–15 to full natural sandhi in Chapters 41–50), supported by 63 Studio Ghibli–style illustrations and a 1,388-entry dictionary with Thai cognates.
+
+### 4. [Sanskrit Made Easy](Sanskrit_Made_Easy.pdf)
+A Classical Sanskrit (IAST) course featuring Ārthuraḥ, Elenā, Ācāryaḥ Albaraḥ, and Āryadevaḥ from 2,000-year-old Pāṭaliputra. Omits the dual number for beginner accessibility, introduces external *sandhi* gradually, transitions from parallel English translations (Chapters 1–30) to unmediated Sanskrit reading (Chapters 31–50), and includes a 1,410-entry dictionary with Thai cognate bridges.
+
+### 5. [Classical Chinese Made Easy](Classical_Chinese_Made_Easy.pdf)
+Set in 21st-century Bangkok with a Chinese-Thai family, four international friends, Master Húng (孔仲尼), and Prof. Oi-jān-sih (愛因士). Glossed throughout with furigana-style Modern Cantonese recitation (Jyutping initials/finals with Yale tone diacritics) to preserve Middle Chinese codas and tones. Includes Thai cognate bridges, Tang and Song poetry in Chapters 31–50, a dedicated **Chapter 51** on Classical Chinese poetry composition, and a 2,700+-entry dictionary.
+
+---
+
+## Repository Structure
+
+```text
+Ancient-Languages-Made-Easy/
+├── README.md
+├── Latin_Made_Easy.pdf
+├── Ancient_Greek_Made_Easy.pdf
+├── Pali_Made_Easy.pdf
+├── Sanskrit_Made_Easy.pdf
+└── Classical_Chinese_Made_Easy.pdf
+```
