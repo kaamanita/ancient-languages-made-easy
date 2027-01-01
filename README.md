@@ -20,7 +20,7 @@ All seven books are typeset in `tufte-book` LaTeX with marginal vocabulary gloss
 | # | Title | Download PDF | Script & Pronunciation | Setting | Dictionary |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | 1 | **Latin Made Easy** | [`Latin_Made_Easy.pdf`](Latin_Made_Easy.pdf) | Latin with macrons & `-ëre` markers; US/UK pronunciation | 21st-century London | 1,541 entries |
-| 2 | **Ancient Greek Made Easy** | [`Ancient_Greek_Made_Easy.pdf`](Ancient_Greek_Made_Easy.pdf) | Polytonic Greek; Roman Koine pronunciation & Katharevousa | 1,389 entries |
+| 2 | **Ancient Greek Made Easy** | [`Ancient_Greek_Made_Easy.pdf`](Ancient_Greek_Made_Easy.pdf) | Polytonic Greek; Roman Koine pronunciation & Katharevousa | 21st-century London | 1,389 entries |
 | 3 | **Pali Made Easy** | [`Pali_Made_Easy.pdf`](Pali_Made_Easy.pdf) | Romanized Pali; gradual external *sandhi* | 21st-century London | 1,388 entries |
 | 4 | **Sanskrit Made Easy** | [`Sanskrit_Made_Easy.pdf`](Sanskrit_Made_Easy.pdf) | Classical Sanskrit (IAST); gradual external *sandhi* | 21st-century London | 1,410 entries |
 | 5 | **Vedic Sanskrit Made Easy** | [`Vedic_Sanskrit_Made_Easy.pdf`](Vedic_Sanskrit_Made_Easy.pdf) | Vedic Sanskrit (IAST); pitch accent & staged *sandhi* | 21st-century London | 1,495 entries |
