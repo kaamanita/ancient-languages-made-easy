@@ -24,7 +24,7 @@ All seven books are typeset in `tufte-book` LaTeX with marginal vocabulary gloss
 | 3 | **Pali Made Easy** | [`Pali_Made_Easy.pdf`](Pali_Made_Easy.pdf) | Romanized Pali; gradual external *sandhi* | 21st-century London | 1,388 entries |
 | 4 | **Sanskrit Made Easy** | [`Sanskrit_Made_Easy.pdf`](Sanskrit_Made_Easy.pdf) | Classical Sanskrit (IAST); gradual external *sandhi* | 21st-century London | 1,410 entries |
 | 5 | **Vedic Sanskrit Made Easy** | [`Vedic_Sanskrit_Made_Easy.pdf`](Vedic_Sanskrit_Made_Easy.pdf) | Vedic Sanskrit (IAST); pitch accent & staged *sandhi* | 21st-century London | 1,495 entries |
-| 6 | **Classical Chinese Made Easy** | [`Classical_Chinese_Made_Easy.pdf`](Classical_Chinese_Made_Easy.pdf) | Traditional Chinese (*wényán*); Modern Cantonese (Jyutping–Yale)[span_42] | 21st-century Bangkok | 2,700+ entries |
+| 6 | **Classical Chinese Made Easy** | [`Classical_Chinese_Made_Easy.pdf`](Classical_Chinese_Made_Easy.pdf) | Traditional Chinese (*wényán*); Modern Cantonese (Jyutping–Yale) | 21st-century Bangkok | 2,700+ entries |
 | 7 | **Old English Made Easy** | [`Old_English_Made_Easy.pdf`](Old_English_Made_Easy.pdf) | Late West Saxon Old English (c. 950–1050) | 21st-century London | 1,460 entries |
 
 ---
